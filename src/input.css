@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+
+
+:root {
+    --color-background: #0d0f12;
+}
+
+@theme {
+    --bg-primary: #0d0f12;
+    --bg-secondary: #121d2b;
+    /* --font-primary: "Plus Jakarta Sans Variable",  sans-serif; */
+    --font-primary: 'Woofart', sans-serif;
+    --background-image-gradiente-card: linear-gradient(145deg, rgba(48, 12, 57, 0.7) 0%, rgba(18, 29, 43, 0.9) 100%);
+    
+}
+@utility bg-primary {
+    background-color: #000000;
+    background-image: 
+    radial-gradient(circle 550px at 0% 0%, rgba(13, 28, 91, 0.95) 0%, transparent 80%),
+    radial-gradient(circle 600px at 100% 100%, #300c39f2 0%, transparent 80%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+@font-face {
+    font-family: 'Woofart';
+    src: url('./fonts/wotfard-regular-webfont.woff2') format('woff2'),
+    url('./fonts/wotfard-regular-webfont.woff2') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}

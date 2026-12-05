@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="body" x1="112" y1="112" x2="388" y2="388" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.48" stop-color="#0878E8"/>
+      <stop offset="1" stop-color="#073B9B"/>
+    </linearGradient>
+    <linearGradient id="top" x1="125" y1="105" x2="385" y2="205" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DD3FC"/>
+      <stop offset="0.5" stop-color="#269AF4"/>
+      <stop offset="1" stop-color="#0759CE"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="282" y1="300" x2="462" y2="446" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#082B68"/>
+      <stop offset="1" stop-color="#03183D"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="300" y1="288" x2="447" y2="449" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60C9FF"/>
+      <stop offset="1" stop-color="#0879E8"/>
+    </linearGradient>
+  </defs>
+  <!-- Database cylinder -->
+  <path d="M92 137v226c0 42 75 76 168 76s168-34 168-76V137H92Z" fill="url(#body)"/>
+  <path d="M92 137c0 42 75 76 168 76s168-34 168-76-75-76-168-76S92 95 92 137Z" fill="url(#top)" stroke="#7DD3FC" stroke-width="7"/>
+  <path d="M92 211c0 42 75 76 168 76s168-34 168-76" stroke="#062B68" stroke-width="13"/>
+  <path d="M92 287c0 42 75 76 168 76 31 0 60-4 85-12" stroke="#062B68" stroke-width="13"/>
+  <path d="M103 140v218c0 30 43 57 104 68" stroke="#7DD3FC" stroke-opacity=".42" stroke-width="8" stroke-linecap="round"/>
+  <!-- SQL badge -->
+  <rect x="238" y="282" width="244" height="164" rx="38" fill="url(#rim)"/>
+  <rect x="248" y="292" width="224" height="144" rx="30" fill="url(#badge)" stroke="#1D9BF0" stroke-width="3"/>
+  <text x="360" y="389" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="77" font-weight="800" letter-spacing="-4" fill="#FFFFFF">SQL</text>
+</svg>
