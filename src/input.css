@@ -4,12 +4,14 @@
 
 
 :root {
-    --color-background: #0d0f12;
+    --color-background: #11272b;
 }
 
 @theme {
     --bg-primary: #0d0f12;
-    --bg-secondary: #121d2b;
+    --color-tercero: #12CFEA;
+    /* --color-purple: #0c1a50; */
+    --color-secondary: #610971;
     /* --font-primary: "Plus Jakarta Sans Variable",  sans-serif; */
     --font-primary: 'Woofart', sans-serif;
     --background-image-gradiente-card: linear-gradient(145deg, rgba(48, 12, 57, 0.7) 0%, rgba(18, 29, 43, 0.9) 100%);

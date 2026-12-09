@@ -9,21 +9,19 @@
 
     <title>Portafolio - Web Page</title>
 </head>
-<body class="bg-primary font-primary min-h-screen text-gray-200">
+<body class="bg-primary font-primary min-h-screen text-gray-200 box-border">
     <header id="inicio" class=" relative flex justify-around items-center py-5 text-white backdrop-blur-md border-b-2 border-b-gray-100/10 z-50">
 
-        <!-- Logo -->
         <a href="index.html" class="drop-shadow-[0_0_5px_rgba(34,211,238,0.4)] font-bold text-2xl bg-clip-text bg-linear-to-r from-blue-700 to-violet-700 text-transparent">
             ByGeorge
         </a>
 
-        <!-- Navegación Desktop -->
         <nav class="flex gap-4 text-white items-center">
             <ul class="hidden md:flex space-x-8 font-medium items-center">
             <li class="hover:scale-110 transition-all ease-linear duration-75"><a class="nav-link" href="#inicio">Inicio</a></li>
             <li class="hover:scale-110 transition-all ease-linear duration-75"><a class="nav-link" href="#proyectos">Proyectos</a></li>
             <li class="hover:scale-110 transition-all ease-linear duration-75"><a class="nav-link" href="#experiencia">Experiencia</a></li>
-            <li class="hover:scale-110 transition-all ease-linear duration-75"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="hover:scale-110 transition-all ease-linear duration-75"><a class="nav-link" href="#skills">Habilidades</a></li>
             <li>
                 <a href="#cv" class="hover:shadow-[0_0_30px_rgba(255,255,255,0.45)] hover:bg-white hover:text-gray-900 border border-blue-700 transition-all hover:border-white ease-in-out py-1.5 px-5 rounded-3xl bg-white/10 text-gray-200">
                 Ver CV &#8594;
@@ -38,11 +36,11 @@
         </nav>
 
         <!-- Mobile Menu (agregado 'hidden' por defecto y fondo oscuro sólido/translúcido) -->
-        <div id="mobileMenu" class="md:hidden absolute hidden top-full left-0 w-full bg-gray-950/95 backdrop-blur-xl border-b border-white/10 py-6 px-6 flex-col space-y-4">
+        <div id="mobileMenu" class="md:hidden absolute  hidden top-full left-0 w-full bg-gray-950/95 backdrop-blur-xl border-b border-white/10 py-6 px-6 flex-col space-y-4">
             <a href="#inicio" class="block text-lg hover:text-blue-400 transition-colors">Inicio</a>
-            <a href="#proyectos" class="text-lg hover:text-blue-400 transition-colors">Proyectos</a>
-            <a href="#experiencia" class="text-lg hover:text-blue-400 transition-colors">Experiencias</a>
-            <a href="#skills" class="text-lg hover:text-blue-400 transition-colors">Skill</a>
+            <a href="#proyectos" class="block text-lg hover:text-blue-400 transition-colors">Proyectos</a>
+            <a href="#experiencia" class="block text-lg hover:text-blue-400 transition-colors">Experiencias</a>
+            <a href="#skills" class="text-lg hover:text-blue-400 transition-colors">Habilidades</a>
         </div>
 
     </header>
@@ -88,68 +86,73 @@
     <div class="w-full overflow-hidden leading-none  "><svg viewBox="0 0 150 50" preserveAspectRatio="none" class="block w-full h-14 md:h-24 fill-blue-950/20  "><path d="M -5,50 L -5,12.14 L 0 12.14 L 1.52 12.53 L 3.03 12.93 L 4.55 13.33 L 6.06 13.72 L 7.58 14.1 L 9.09 14.45 L 10.61 14.77 L 12.12 15.07 L 13.64 15.33 L 15.15 15.55 L 16.67 15.73 L 18.18 15.88 L 19.7 15.97 L 21.21 16.02 L 22.73 16.02 L 24.24 15.97 L 25.76 15.87 L 27.27 15.72 L 28.79 15.53 L 30.3 15.28 L 31.82 14.98 L 33.33 14.62 L 34.85 14.19 L 36.36 13.66 L 37.88 13.04 L 39.39 12.34 L 40.91 11.55 L 42.42 10.72 L 43.94 9.87 L 45.45 9.04 L 46.97 8.26 L 48.48 7.57 L 50 7.01 L 51.52 6.59 L 53.03 6.32 L 54.55 6.23 L 56.06 6.29 L 57.58 6.51 L 59.09 6.87 L 60.61 7.34 L 62.12 7.89 L 63.64 8.47 L 65.15 9.05 L 66.67 9.62 L 68.18 10.14 L 69.7 10.61 L 71.21 11.05 L 72.73 11.44 L 74.24 11.82 L 75.76 12.2 L 77.27 12.6 L 78.79 13.03 L 80.3 13.51 L 81.82 14.04 L 83.33 14.61 L 84.85 15.22 L 86.36 15.83 L 87.88 16.44 L 89.39 17.01 L 90.91 17.52 L 92.42 17.93 L 93.94 18.23 L 95.45 18.39 L 96.97 18.4 L 98.48 18.24 L 100 17.88 L 101.52 17.31 L 103.03 16.53 L 104.55 15.56 L 106.06 14.44 L 107.58 13.22 L 109.09 11.97 L 110.61 10.74 L 112.12 9.6 L 113.64 8.62 L 115.15 7.84 L 116.67 7.3 L 118.18 7.01 L 119.7 6.96 L 121.21 7.15 L 122.73 7.55 L 124.24 8.13 L 125.76 8.86 L 127.27 9.72 L 128.79 10.67 L 130.3 11.66 L 131.82 12.65 L 133.33 13.61 L 134.85 14.48 L 136.36 15.24 L 137.88 15.86 L 139.39 16.35 L 140.91 16.73 L 142.42 16.99 L 143.94 17.18 L 145.45 17.29 L 146.97 17.35 L 148.48 17.37 L 150 17.36 L 155,17.36 L 155,50 Z" /></svg>
         <div class="w-full bg-blue-950/20 px-6 py-12 " id="proyectos">
             <div class="w-full max-w-6xl mx-auto ">
-                <h3 class="headline text-2xl md:text-4xl font-extrabold text-white text-center pb-20">Proyectos</h3>
+                <div class="card-title">
+                    <div class="flex flex-col items-center text-center gap-4">
+                        <h3 class="headline text-4xl md:text-5xl font-extrabold  text-white text-center">Proyectos</h3>
+                        <div class="w-20 text-center h-1.5 bg-linear-to-r md:before from-tercero to-secondary rounded-3xl"></div>
+                    </div>
+                </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-20 ">
                     <div class="card1">
-                        <div class="flex flex-col bg-white/10 backdrop-blur-md outline-none  hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <div class="group flex flex-col bg-white/5 backdrop-blur-md outline-none  hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
                             <img src="./dist/img/webpage.png" alt="" class="w-full aspect-video object-cover object-top">
-                            <section class="p-2 flex flex-col flex-1">
-                                <span class="font-extrabold text-2xl bg-clip-text bg-linear-to-r from-blue-700 to-violet-700 text-transparent">Landing page - Freelancer</span>
+                            <section class="p-2 flex flex-col flex-1 ">
+                                <span class="font-extrabold text-white text-2xl bg-clip-text group-hover:text-tercero transition-colors">Landing page - Freelancer</span>
                                 <div class="flex flex-wrap gap-2 mt-2">
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">HTML</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">SCSS</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">JavaScript</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">HTML</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">SCSS</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">JavaScript</span>
                                 </div>
                                 <p class="pt-6 text-base/6">Se desarrollo esta página web a partir de los requerimientos del cliente, SEO técnico básico optimizado.</p>
 
-                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center p-1.5 gap-1 w-fit" target="_blank">
-                                    <img src="./dist/icons/git.svg" width="32px" alt="Ver codigo Landing Page - GitHub">
-                                    Ver codigo &#8594;
+                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center bg-clip-text text-tercero hover:text:white p-1.5 gap-1 w-fit" target="_blank">
+                                    <img src="./dist/icons/git.svg"  width="32px" alt="Ver codigo Landing Page - GitHub">
+                                    <span class="hover:text-white">Ver codigo &#8594</span> 
                                 </a>
                             </section>
                         </div>
                     </div>
 
                     <div class="card2">
-                        <div class="flex flex-col bg-white/10 backdrop-blur-md   hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <div class="group flex flex-col bg-white/5 backdrop-blur-md   hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
                             <img src="./dist/img/itca.webp" alt="" class="w-full aspect-video object-cover object-top">
                             <section class="p-2 flex flex-col flex-1">
-                                <span class="font-extrabold text-2xl bg-clip-text bg-linear-to-r from-blue-700 to-violet-700 text-transparent">Control de Asistencia - ITCA</span>
+                                <span class="font-extrabold text-2xl bg-clip-text text-white group-hover:text-tercero transition-colors">Control de Asistencia - ITCA</span>
                                 <div class="flex flex-wrap gap-2 mt-2">
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">HTML</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">CSS</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">PHP</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">JavaScript</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">HTML</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">CSS</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">PHP</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">JavaScript</span>
                                 </div>
                                 <p class="pt-6 text-base/6">Se desarrollo e implemento un sistema de registro de asistencia para salas de computo, incluye usuarios por rol.</p>
 
-                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center p-1.5 gap-1 w-fit" target="_blank">
+                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center text-tercero p-1.5 gap-1 w-fit" target="_blank">
                                     <img src="./dist/icons/git.svg" width="32px" alt="Ver codigo Control de Asistencia - GitHub">
-                                    Ver codigo &#8594;
+                                    <span class="hover:text-white">Ver codigo &#8594</span> 
                                 </a>
                             </section>
                         </div>
                     </div>
 
                     <div class="card3">
-                        <div class="flex flex-col bg-white/10  backdrop-blur-md hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <div class="group flex flex-col bg-white/5  backdrop-blur-md hover:drop-shadow-[0_0_4px_rgba(34,211,238,0.4)] rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
                             <img src="./dist/img/login.png" alt="" class="w-full aspect-video object-cover object-top">
                             <section class="p-2 flex flex-col flex-1">
-                                <span class="font-extrabold text-2xl bg-clip-text bg-linear-to-r from-blue-700 to-violet-700 text-transparent">Sistema de Inventario - UTTC</span>
+                                <span class="font-extrabold text-2xl bg-clip-text text-white group-hover:text-tercero transition-colors">Sistema de Inventario - UTTC</span>
                                 <div class="flex flex-wrap gap-2 mt-2">
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">HTML</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">CSS</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">PHP</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">AJAX</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">MySQL</span>
-                                    <span class="bg-gradiente-card outline-none px-2 py-1 rounded-lg text-sm backdrop-blur-2xl drop-shadow-[0_0_2px_rgba(34,211,238,0.4)]">JavaScript</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">HTML</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">CSS</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">PHP</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">AJAX</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">MySQL</span>
+                                    <span class="bg-white/10 border border-white/15 outline-none px-2 py-1 rounded-lg text-sm text-gray-300">JavaScript</span>
                                 </div>
                                 <p class="pt-6 text-base/6">Se desarrollo esta página web a partir de los requerimientos del cliente, SEO técnico básico optimizado.</p>
 
-                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center p-1.5 gap-1 w-fit" target="_blank">
+                                <a href="#" class="mt-auto pt-5 ml-2 flex items-center text-tercero p-1.5 gap-1 w-fit" target="_blank">
                                     <img src="./dist/icons/git.svg" width="32px" alt="Ver codigo Sistema Inventario - GitHub">
-                                    Ver codigo &#8594;
+                                    <span class="hover:text-white">Ver codigo &#8594</span> 
                                 </a>
                             </section>
                         </div>
@@ -168,97 +171,102 @@
 
             <div class="relative border-l-2 border-white/20 ml-3 md:ml-6 space-y-8">
                 
-                <!-- Puesto 1 (Actual) -->
-                <div class="relative pl-8">
-                <!-- Punto indicador en la línea -->
-                <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-sky-400 ring-4 ring-sky-400/20"></span>
-                
-                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
-                    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
-                        <h4 class="text-xl font-bold text-sky-400">Desarrollador Full Stack</h4>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-400/10 px-3 py-1 rounded-full w-fit">
-                            Mayo 2025 
-                        </span>
-                        </div>
-                        
-                        <p class="text-sm font-medium text-gray-300 mb-4">Instititucion ITCA · Hibrido</p>
-                        
-                        <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
-                            <li class="list-none">Desarrollo de un sistema de control de asistencias en aulas de computo. Acceso por roles alumno - docente - administrador </li>
-                            <li class="">Tecnologias</li>
-                            <ul class="flex gap-2 flex-wrap pt-2">
-                                <li>HTML5</li>
-                                <li>Bootstrap</li>
-                                <li>CSS3</li>
-                                <li>JavaScript</li>
-                                <li>MySQL</li>
-                                <li>PHP</li>
+                <div class="work">
+                    <div class="relative pl-8">
+                    <!-- Punto indicador en la línea -->
+                    <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-sky-400 ring-4 ring-sky-400/20"></span>
+                    
+                    <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                            <h4 class="text-xl font-bold text-sky-400">Desarrollador Full Stack</h4>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-400/10 px-3 py-1 rounded-full w-fit">
+                                Mayo 2025 
+                            </span>
+                            </div>
+                            
+                            <p class="text-sm font-medium text-gray-300 mb-4">Instititución ITCA · Hibrido</p>
+                            
+                            <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
+                                <li class="list-none">Desarrollo de un sistema de control de asistencias en aulas de computo. Acceso por roles alumno - docente - administrador. </li>
+                                <li class="">Tecnologias</li>
+                                <ul class="flex gap-2 flex-wrap pt-2">
+                                    <li>HTML5</li>
+                                    <li>Bootstrap</li>
+                                    <li>CSS3</li>
+                                    <li>JavaScript</li>
+                                    <li>MySQL</li>
+                                    <li>PHP</li>
+                                </ul>
                             </ul>
-                        </ul>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Puesto 2 -->
-                <div class="relative pl-8">
-                    <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-white/40"></span>
-                    
-                    <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
-                        <h4 class="text-xl font-bold text-sky-400">Desarrollo Freelancer - Landing page</h4>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 bg-white/5 px-3 py-1 rounded-full w-fit">
-                            SEP 2026
-                        </span>
-                        </div>
+                <div class="work">
+                    <div class="relative pl-8">
+                        <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-white/40"></span>
                         
-                        <p class="text-sm font-medium text-gray-300 mb-4">Proyecto - Remoto</p>
-                        <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
-                            <li class="list-none">Desarrollo de una pagina web para un Fisioterapeuta, incluye SEO técnico básico optimizado</li>
-                            <li class="">Tecnologias</li>
-                            <ul class="flex gap-2 flex-wrap pt-2">
-                                <li>HTML5</li>
-                                <li>SASS</li>
-                                <li>Boostrap</li>
-                                <li>JavaScript</li>
-                                <li>vsCode</li>
-                                <li>Gulp</li>
-                                <li>Git</li>
-
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                            <h4 class="text-xl font-bold text-sky-400">Desarrollo Freelancer - Landing page</h4>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 bg-white/5 px-3 py-1 rounded-full w-fit">
+                                SEP 2026
+                            </span>
+                            </div>
+                            
+                            <p class="text-sm font-medium text-gray-300 mb-4">Próyecto - Remoto</p>
+                            <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
+                                <li class="list-none">Desarrollo de una página web de un Fisioterapeuta, incluye SEO técnico básico optimizado.</li>
+                                <li class="">Tecnologias</li>
+                                <ul class="flex gap-2 flex-wrap pt-2">
+                                    <li>HTML5</li>
+                                    <li>SASS</li>
+                                    <li>Boostrap</li>
+                                    <li>JavaScript</li>
+                                    <li>vsCode</li>
+                                    <li>Gulp</li>
+                                    <li>Git</li>
+    
+                                </ul>
                             </ul>
-                        </ul>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Puesto 3 -->
-                <div class="relative pl-8">
-                    <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-white/40"></span>
-                    
-                    <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
-                        <h4 class="text-xl font-bold text-sky-400">Desarrollo Sistema Inventario - Backend</h4>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 bg-white/5 px-3 py-1 rounded-full w-fit">
-                            NOV 2026
-                        </span>
-                        </div>
+                <div class="work">
+                    <div class="relative pl-8">
+                        <span class="absolute -left-2.5 top-1.5 h-4 w-4 rounded-full bg-white/40"></span>
                         
-                        <p class="text-sm font-medium text-gray-300 mb-4">Proyecto colaborativo - En sitio</p>
-                        <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
-                            <li class="list-none">Desarrollo e integracin de nuevo módulo en plantilla AdminLTE</li>
-                            <li class="">Tecnologias</li>
-                            <ul class="flex gap-2 flex-wrap pt-2">
-                                <li>HTML5</li>
-                                <li>Boostrap v3.3</li>
-                                <li>JavaScript</li>
-                                <li>Ajax</li>
-                                <li>QR Generator</li>
-                                <li>JQuery</li>
-                                <li>GitHub</li>
-                                <li>Git</li>
-
-
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-colors hover:border-sky-500">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                            <h4 class="text-xl font-bold text-sky-400">Desarrollo Sistema Inventario - Backend</h4>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 bg-white/5 px-3 py-1 rounded-full w-fit">
+                                NOV 2026
+                            </span>
+                            </div>
+                            
+                            <p class="text-sm font-medium text-gray-300 mb-4">Proyecto colaborativo - En sitio</p>
+                            <ul class="list-disc list-inside space-y-1.5 text-sm text-gray-300">
+                                <li class="list-none">Desarrollo e integración de nuevo módulo de inventario en plantilla AdminLTE, para la gestión y administración de áreas y equipos de computo.</li>
+                                <li class="">Tecnologias</li>
+                                <ul class="flex gap-2 flex-wrap pt-2">
+                                    <li>HTML5</li>
+                                    <li>Boostrap v3.3</li>
+                                    <li>JavaScript</li>
+                                    <li>Ajax</li>
+                                    <li>QR Generator</li>
+                                    <li>JQuery</li>
+                                    <li>GitHub</li>
+                                    <li>Git</li>
+    
+    
+                                </ul>
                             </ul>
-                        </ul>
+                        </div>
                     </div>
-                </div>
+                </div
 
             </div>
         </section>
@@ -332,8 +340,8 @@
             <!-- VS Code -->
             <div class="skill">
                 <div class="group flex flex-col items-center justify-center gap-3 p-6 rounded-xl bg-white/5 backdrop-blur-md border border-white/10 hover:bg-white/10 hover:border-blue-400/50 hover:-translate-y-1 transition-all duration-300">
-                    <img src="./dist/icons/vscode.svg" alt="VS Code" class="w-12 h-12 object-contain group-hover:scale-110 transition-transform">
-                    <span class="text-sm font-medium text-gray-300 group-hover:text-white">VS Code</span>
+                    <img src="./dist/icons/tailwind.svg" alt="VS Code" class="w-12 h-12 object-contain group-hover:scale-110 transition-transform">
+                    <span class="text-sm font-medium text-gray-300 group-hover:text-white">Tailwind</span>
                 </div>
             </div>
 
@@ -356,18 +364,18 @@
         </div>
     </section>
 
-    <div class="max-w-4xl mx-auto w-full px-4 flex justify-center pt-40">
-        <span class="backdrop-blur-md w-full text-center bg-white/10 border border-white/15 text-white text-sm font-medium px-4 p-5 rounded-4xl">
-            <h2 class="font-extrabold text-5xl">Contactame</h2>
+    <div class="max-w-4xl mx-auto w-1/2 px-4 flex justify-center pt-40">
+        <span class="backdrop-blur-md w-full text-center bg-white/5 border border-white/15 text-white text-sm font-medium px-4 p-5 rounded-4xl">
+            <h2 class="font-extrabold text-2xl md:text-4xl">Contactame</h2>
             <div class="flex justify-center pt-15 items-center gap-2 mt-10">
                 <a href="https://api.whatsapp.com/send?phone=7333377315" target="_blank">
-                    <img src="./dist/icons/whats.svg" class="w-12" alt="Contacto WhtasApp">
+                    <img src="./dist/icons/whats.svg" class="w-10" alt="Contacto WhtasApp">
                 </a>
                 <a href="https://www.instagram.com/charmingar911/" target="_blank">
-                    <img src="./dist/icons/img.svg" class="w-12" alt="Contacto WhtasApp">
+                    <img src="./dist/icons/img.svg" class="w-10" alt="Contacto WhtasApp">
                 </a>
                 <a href="https://www.linkedin.com/in/jorge-salgado-santana-b4894b336/" target="_blank">
-                    <img src="./dist/icons/linkedin.svg" class="w-12" alt="Contacto WhtasApp">
+                    <img src="./dist/icons/linkedin.svg" class="w-10" alt="Contacto WhtasApp">
                 </a>
                 
             </div>
@@ -375,7 +383,7 @@
         
     </div>
     <footer class="border-t border-gray-500/20 mt-10 relative flex justify-around items-center py-5 text-white backdrop-blur-md border-b-2 border-b-gray-100/10 z-50">
-        <div class="w-full max-w-7xl mx-auto justify-around flex text-gray-500">
+        <div class="w-full max-w-7xl mx-auto justify-around text-sm flex gap-2 md:text-lg flex-wrap shrink-0 text-gray-500">
             <h5>Todos los derechos reservador </h5>
             <span>2026 -2027</span>
             <p>&copy By George</p>
