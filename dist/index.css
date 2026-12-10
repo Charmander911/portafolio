@@ -348,6 +348,9 @@
   .w-4 {
     width: calc(var(--spacing) * 4);
   }
+  .w-7xl {
+    width: var(--container-7xl);
+  }
   .w-8 {
     width: calc(var(--spacing) * 8);
   }
@@ -1151,6 +1154,9 @@
     }
     .md\:w-2\/3 {
       width: calc(2 / 3 * 100%);
+    }
+    .md\:w-7xl {
+      width: var(--container-7xl);
     }
     .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
