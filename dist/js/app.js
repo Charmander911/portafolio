@@ -39,8 +39,9 @@ const slideUp = {
     distance: '100%',
     origin: 'bottom',
     delay: 90,
+    easing: 'ease-out',
     interval: 150,
-    opacity: null,
+    opacity: 0,
     // mobile: false,
     destroy: true
 };
