@@ -10,7 +10,7 @@ const cards = [
 const rightside = document.querySelector('.rightside');
 const leftside = document.querySelector('.leftside');
 const works = document.querySelectorAll('.work')
-console.log(works);
+// console.log(works);
 
 const skills = document.querySelectorAll('.skill');
 // console.log(skills)
@@ -105,6 +105,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
 
 function scrollNavBar(){
     const links = document.querySelectorAll('.nav-link');
+    console.log(links)
     links.forEach(link => {
         link.addEventListener('click', function (e){
             e.preventDefault();
