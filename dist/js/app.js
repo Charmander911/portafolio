@@ -105,7 +105,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
 
 function scrollNavBar(){
     const links = document.querySelectorAll('.nav-link');
-    console.log(links)
+    // console.log(links)
     links.forEach(link => {
         link.addEventListener('click', function (e){
             e.preventDefault();
